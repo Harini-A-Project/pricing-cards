@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - Simple Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="pricing-section">
+
+        <div class="heading">
+            <span class="tag">SIMPLE & TRANSPARENT</span>
+            <h1>Plans that grow <span>with you.</span></h1>
+            <p>Choose the perfect plan to unlock your potential.</p>
+        </div>
+
+        <!-- Billing Toggle -->
+        <div class="billing-toggle">
+            <button id="monthly" class="toggle-btn active"
+                aria-pressed="true">Monthly</button>
+
+            <button id="yearly" class="toggle-btn"
+                aria-pressed="false">Yearly</button>
+
+            <span class="save-badge">Save 20%</span>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <article class="card">
+
+                <div class="plan-icon">✦</div>
+
+                <h2>Starter</h2>
+                <p class="description">Perfect for getting started.</p>
+
+                <div class="price-box">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="0"
+                        data-yearly="0">0</span>
+                    <span class="unit">per month</span>
+                </div>
+
+                <button class="plan-btn">Get Started</button>
+
+                <p class="features-title">What's included</p>
+
+                <ul>
+                    <li>✓ Access to basic features</li>
+                    <li>✓ 2 projects</li>
+                    <li>✓ Basic analytics</li>
+                    <li>✓ Email support</li>
+                    <li>✓ Community access</li>
+                </ul>
+
+            </article>
+
+
+            <!-- Pro Plan -->
+            <article class="card popular">
+
+                <div class="popular-ribbon">MOST POPULAR</div>
+
+                <div class="plan-icon">✧</div>
+
+                <h2>Professional</h2>
+                <p class="description">For creators ready to grow.</p>
+
+                <div class="price-box">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="499"
+                        data-yearly="4790">499</span>
+                    <span class="unit">per month</span>
+                </div>
+
+                <button class="plan-btn primary-btn">Choose Pro</button>
+
+                <p class="features-title">Everything in Starter, plus</p>
+
+                <ul>
+                    <li>✓ Unlimited projects</li>
+                    <li>✓ Advanced analytics</li>
+                    <li>✓ Priority support</li>
+                    <li>✓ Custom integrations</li>
+                    <li>✓ Team collaboration</li>
+                </ul>
+
+            </article>
+
+
+            <!-- Team Plan -->
+            <article class="card">
+
+                <div class="plan-icon">◇</div>
+
+                <h2>Enterprise</h2>
+                <p class="description">Powerful tools for your team.</p>
+
+                <div class="price-box">
+                    <span class="currency">₹</span>
+                    <span class="price"
+                        data-monthly="1499"
+                        data-yearly="14390">1499</span>
+                    <span class="unit">per month</span>
+                </div>
+
+                <button class="plan-btn">Choose Enterprise</button>
+
+                <p class="features-title">Everything in Pro, plus</p>
+
+                <ul>
+                    <li>✓ Unlimited team members</li>
+                    <li>✓ Dedicated account manager</li>
+                    <li>✓ Advanced security</li>
+                    <li>✓ 24/7 premium support</li>
+                    <li>✓ Custom solutions</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+        <footer>
+            <p>© 2026 Nova. Designed for your next big idea.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
